@@ -1,0 +1,15 @@
+name: Compass
+description: Check a repository's Compass records and summarize their changes on pull requests.
+author: codgician
+branding:
+  icon: compass
+  color: blue
+inputs:
+  base:
+    description: >-
+      Commit to compare with. Defaults to HEAD^1 on pull_request events, which needs a checkout with
+      fetch-depth 2. Other events only run the check.
+    required: false
+runs:
+  using: node24
+  main: action.mts

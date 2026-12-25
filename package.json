@@ -1,0 +1,25 @@
+{
+  "name": "compass-repository",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "check": "tsc",
+    "test": "node --test \"test/*.test.mts\""
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^7.1.2"
+  },
+  "pi": {
+    "extensions": [
+      "./plugin/extensions/pi.ts"
+    ],
+    "skills": [
+      "./plugin/skills"
+    ]
+  }
+}

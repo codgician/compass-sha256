@@ -1,0 +1,10 @@
+{
+  "name": "compass",
+  "private": true,
+  "type": "module",
+  "omp": {
+    "extensions": [
+      "./extensions/omp.ts"
+    ]
+  }
+}

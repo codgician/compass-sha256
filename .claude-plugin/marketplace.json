@@ -1,0 +1,11 @@
+{
+  "name": "compass",
+  "owner": { "name": "codgician" },
+  "plugins": [
+    {
+      "name": "compass",
+      "source": "./plugin",
+      "description": "Keep a repository's goals, principles, facts, decisions and specs in Markdown that agents read, update and check."
+    }
+  ]
+}
